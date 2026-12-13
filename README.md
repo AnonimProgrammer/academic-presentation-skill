@@ -1,7 +1,11 @@
+<div align="center">
+
 # academic-presentation
 
 [![Release](https://img.shields.io/github/v/release/AnonimProgrammer/academic-presentation-skill?style=flat-square)](https://github.com/AnonimProgrammer/academic-presentation-skill/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-orange?style=flat-square)](./LICENSE)
+
+</div>
 
 A Claude skill that builds research-based institutional presentations as .pptx files.
 
