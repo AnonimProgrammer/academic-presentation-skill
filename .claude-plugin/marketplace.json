@@ -1,0 +1,7 @@
+{
+  "name": "academic-presentation-marketplace",
+  "owner": { "name": "AnonimProgrammer" },
+  "plugins": [
+    { "name": "academic-presentation", "source": "./" }
+  ]
+}
